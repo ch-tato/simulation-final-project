@@ -1,0 +1,28 @@
+# ============================================================
+# Metadata laporan — edit file ini untuk menyesuaikan sampul
+# ============================================================
+
+tipe: "LAPORAN SEMENTARA"
+mata-kuliah: "Pemodelan dan Simulasi Kelas C"
+
+judul: "Simulasi Assembly Line Gizmo"
+subjudul: "(Banks DESS 5e, Sec. 13.5)"
+
+kelompok: "Kelompok 3"
+anggota:
+  - nama: "Muhammad Quthbi Danish Abqori"
+    nrp: "5025241036"
+  - nama: "Nathanael Oliver Amadhika Yuswana"
+    nrp: "5025241109"
+  - nama: "Ida Bagus Gde Dimas Sutha Maha"
+    nrp: "5025241218"
+
+catatan: "Model: JaamSim 2026-08   ·   Analisis: spreadsheet"
+
+institusi:
+  departemen: "Departemen Teknik Informatika"
+  fakultas: "Fakultas Teknologi Elektro dan Informatika Cerdas"
+  nama: "Institut Teknologi Sepuluh Nopember"
+  kota: "Surabaya"
+
+tahun: "2026"
