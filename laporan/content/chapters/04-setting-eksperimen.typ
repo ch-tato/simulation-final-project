@@ -5,9 +5,9 @@
 = Setting Eksperimen
 
 #figure(
-  image("../../assets/figures/11-key-inputs.png", width: 100%),
-  caption: [Input Editor `Simulation`, tab Key Inputs.],
-) <fig-key-inputs>
+  image("../../assets/figures/19-ie-simulation-runs.png", width: 100%),
+  caption: [Input Editor `Simulation`: `RunDuration`, `InitializationDuration`, `RunOutputList` (atas) dan tab Multiple Runs dengan `NumberOfReplications` = 10 (bawah).],
+) <fig-multiple-runs>
 
 #figure(
   table(

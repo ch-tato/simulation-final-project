@@ -1,5 +1,5 @@
 // ============================================================
-// Entry point utama — Laporan Sementara Simulasi Assembly Line Gizmo
+// Entry point utama — Laporan Final Project Simulasi Assembly Line Gizmo
 // Compile: typst compile main.typ
 // ============================================================
 
@@ -49,6 +49,11 @@
 #include "content/chapters/01-deskripsi-kasus.typ"
 #include "content/chapters/02-diagram-alur.typ"
 #include "content/chapters/03-model-jaamsim.typ"
+#include "content/chapters/03b-asumsi.typ"
+#include "content/chapters/07-input-analysis.typ"
 #include "content/chapters/04-setting-eksperimen.typ"
+#include "content/chapters/08-output-analysis.typ"
 #include "content/chapters/05-verifikasi.typ"
 #include "content/chapters/06-validasi.typ"
+#include "content/chapters/09-decision-policy.typ"
+#include "content/chapters/10-kesimpulan.typ"

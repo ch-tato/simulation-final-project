@@ -1,6 +1,6 @@
 # simulation-final-project — Simulasi Assembly Line Gizmo
 
-Laporan Sementara Final Project **Pemodelan dan Simulasi Kelas C** (Kelompok 3), ditulis dengan [Typst](https://typst.app) berdasarkan template buku TA ITS.
+Laporan Final Project **Pemodelan dan Simulasi Kelas C** (Kelompok 3), ditulis dengan [Typst](https://typst.app) berdasarkan template buku TA ITS.
 
 Kasus: lini perakitan gizmo 6 stasiun (Banks dkk., *Discrete-Event System Simulation* 5e, Sec. 13.5), dimodelkan di JaamSim 2026-08 dan dianalisis di spreadsheet.
 
@@ -46,10 +46,15 @@ laporan/
 
 1. Deskripsi Kasus
 2. Diagram Alur
-3. Model di JaamSim
-4. Setting Eksperimen
-5. Verifikasi
-6. Validasi terhadap Buku
+3. Model di JaamSim (screenshot View, Input Editor, Output Viewer)
+4. Asumsi Model
+5. Input Analysis (KS, chi-square)
+6. Setting Eksperimen
+7. Output Analysis (warm-up Welch, throughput, utilisasi)
+8. Verifikasi
+9. Validasi terhadap Buku (+ sensitivitas)
+10. Decision Policy (skenario CRN)
+11. Kesimpulan
 
 ## Lisensi
 
